@@ -2,7 +2,6 @@
 
 Group No: 15
 |---|
-**Name:** Adarsh V Kapse
 **Mentor Name:** Prof. Sandeep Kudal
 **Project Name:** Launching Toy
 
